@@ -1,4 +1,5 @@
 export default {
+  modular: true,
   isolated: true,
   files: [
     'lib/adapters/adapters.js',
